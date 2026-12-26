@@ -29,6 +29,11 @@ Performed extensive web functional testing, applying black-box techniques, valid
 Authored comprehensive testing artifacts, covering rigorous test case design matrices, boundary condition analysis, equivalence partitioning, and structured defect reporting.
 *   **Deliverables:** Master test matrices, equivalence partitioning partitions, BVA boundary evaluations, and Jira-structured bug reporting.
 
+### 🗄️ [SQL Data Quality Tests](https://github.com/hernanvargas-byte/sql-data-quality-tests)
+Built a set of SQL checks that find broken data in an online store database, each one proven by automated tests.
+*   **Technologies:** SQL, SQLite, Python, Pytest, GitHub Actions.
+*   **Core Achievements:** Wrote 8 checks covering duplicates, orphan records, mismatched totals, and invalid values. Added 20 automated tests that run each check against correct data and against deliberately introduced defects, executed on every push through CI.
+
 ---
 
 ## 🎯 Core Focus & Competencies
