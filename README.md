@@ -29,6 +29,21 @@ Performed extensive web functional testing, applying black-box techniques, valid
 Authored comprehensive testing artifacts, covering rigorous test case design matrices, boundary condition analysis, equivalence partitioning, and structured defect reporting.
 *   **Deliverables:** Master test matrices, equivalence partitioning partitions, BVA boundary evaluations, and Jira-structured bug reporting.
 
+### 🧪 [Restful Booker – API Testing & Validation Suite](https://github.com/hernanvargas-byte/restful-booker-api-automation)
+Automated the full lifecycle of a booking (create, read, update, delete) against the public Restful Booker API.
+*   **Technologies:** Python, Pytest, Requests, JSON Schema.
+*   **Core Achievements:** Applied the API Client Pattern, validated response contracts with JSON Schema, handled token authentication through fixtures, and generated test data dynamically with automatic cleanup.
+
+### 📦 [Order State Validator](https://github.com/hernanvargas-byte/order-state-validator)
+Built and tested a Python validator that checks whether an e-commerce order moved through its statuses in a valid sequence.
+*   **Technologies:** Python, Pytest, Object-Oriented Programming.
+*   **Core Achievements:** Covered 9 valid, invalid, and edge-case scenarios with parametrized tests, including skipped steps, reversed order, and changes after a final status.
+
+### 🛒 [SauceDemo – E2E Test Automation with Playwright](https://github.com/hernanvargas-byte/playwright-saucedemo-e2e)
+Automated login, cart, and product sorting scenarios for a demo e-commerce site.
+*   **Technologies:** Python, Pytest, Playwright, Page Object Model (POM), GitHub Actions.
+*   **Core Achievements:** Used user-facing locators and web-first assertions with no explicit waits, and set up a CI pipeline that runs the suite on every push and pull request.
+
 ### 🗄️ [SQL Data Quality Tests](https://github.com/hernanvargas-byte/sql-data-quality-tests)
 Built a set of SQL checks that find broken data in an online store database, each one proven by automated tests.
 *   **Technologies:** SQL, SQLite, Python, Pytest, GitHub Actions.
